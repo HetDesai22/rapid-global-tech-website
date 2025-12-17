@@ -2,16 +2,16 @@ import AOS from "aos";
 import "aos/dist/aos.css";
 import { useEffect } from "react";
 import Navbar from "./components/navbar";
-import Hero from "./sections/Hero";
-import WhyOffshore from "./sections/WhyOffshore";
-import CoreValues from "./sections/CoreValue";
-import Stats from "./sections/Stats";
-import SmartOperations from "./sections/SmartOperations";
-import QuantifiableImpact from "./sections/QuantifiableImpact";
-import CostSavings from "./sections/CostSavings";
-import ClientResults from "./sections/ClientResults";
-import GlobalImpact from "./sections/GlobalImpact";
-import FinalCTA from "./sections/FinalCTA";
+import Hero from "./sections/home/Hero";
+import WhyOffshore from "./sections/home/WhyOffshore";
+import CoreValues from "./sections/home/CoreValue";
+import Stats from "./sections/home/Stats";
+import SmartOperations from "./sections/home/SmartOperations";
+import QuantifiableImpact from "./sections/home/QuantifiableImpact";
+import CostSavings from "./sections/home/CostSavings";
+import ClientResults from "./sections/home/ClientResults";
+import GlobalImpact from "./sections/home/GlobalImpact";
+import FinalCTA from "./sections/home/FinalCTA";
 import Footer from "./components/Footer";
 
 function App() {
