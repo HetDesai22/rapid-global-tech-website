@@ -10,7 +10,7 @@ export default function Footer() {
             Rapid Global Tech Pvt. Ltd.
           </h3>
           <p className="text-sm text-gray-400 leading-relaxed">
-            Vadodara, Gujarat, India
+            Surat, Gujarat, India
             <br />
             Email:{" "}
             <a
