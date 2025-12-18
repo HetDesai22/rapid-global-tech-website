@@ -29,7 +29,7 @@ export default function Navbar() {
             <a href="/about">About Us</a>
           </li>
           <li className="hover:text-blue-400 cursor-pointer">
-            <a href="/">Why Choose Us</a>
+            <a href="/why-choose-us">Why Choose Us</a>
           </li>
           <li className="hover:text-blue-400 cursor-pointer">
             <a href="/">Contact</a>

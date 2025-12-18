@@ -1,4 +1,5 @@
 import React from "react";
+import { Link } from "react-router-dom";
 
 export default function Hero() {
   return (
@@ -19,9 +20,11 @@ export default function Hero() {
 
       {/* Buttons */}
       <div className="flex gap-4 mt-10 flex-wrap justify-center">
-        <button className="bg-blue-600 hover:bg-blue-700 px-8 py-3 rounded-lg text-lg font-semibold">
-          Explore Services
-        </button>
+        <Link to="/services">
+          <button className="bg-blue-600 hover:bg-blue-700 px-8 py-3 rounded-lg text-lg font-semibold">
+            Explore Services
+          </button>
+        </Link>
 
         <button className="bg-white text-gray-900 hover:bg-gray-200 px-8 py-3 rounded-lg text-lg font-semibold">
           Book a Consultation
