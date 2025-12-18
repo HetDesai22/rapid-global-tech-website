@@ -1,7 +1,10 @@
 export default function ServicesIntro() {
   return (
     <section className="bg-white py-20 px-6">
-      <div className="max-w-5xl mx-auto text-center text-lg text-gray-700 leading-relaxed">
+      <div
+        className="max-w-5xl mx-auto text-center text-lg text-gray-700 leading-relaxed"
+        data-aos="fade-up"
+      >
         <p>
           Rapid Global Tech provides end-to-end offshore department management
           for international businesses — covering procurement, pricing, finance,

@@ -1,3 +1,4 @@
+// 👉 STEP 1: DEFINE DATA FIRST
 const services = [
   {
     title: "🛒 Procurement & Pricing Management",
@@ -67,16 +68,26 @@ const services = [
   },
 ];
 
+// 👉 STEP 2: USE DATA BELOW
 export default function ServicesList() {
   return (
     <section className="bg-gray-50 py-20 px-6">
       <div className="max-w-6xl mx-auto grid gap-12">
         {services.map((service, i) => (
-          <div key={i} className="bg-white p-10 rounded-2xl shadow border">
+          <div
+            key={i}
+            className="bg-white p-10 rounded-2xl shadow border"
+            data-aos="fade-up"
+            data-aos-delay={i * 120}
+          >
             <h3 className="text-2xl font-bold text-blue-700 mb-4">
               {service.title}
             </h3>
-            <p className="text-gray-700 mb-6">{service.desc}</p>
+
+            <p className="text-gray-700 mb-6">
+              {service.desc}
+            </p>
+
             <ul className="list-disc pl-6 space-y-2 text-gray-600">
               {service.items.map((item, j) => (
                 <li key={j}>{item}</li>
