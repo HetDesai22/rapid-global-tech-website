@@ -10,6 +10,7 @@ import HomePage from "./pages/HomePage";
 import AboutPage from "./pages/AboutPage";
 import ServicesPage from "./pages/ServicesPage";
 import WhyChooseUsPage from "./pages/WhyChooseUsPage";
+import ContactUSPage from "./pages/ContactUSPage";
 
 function App() {
   useEffect(() => {
@@ -25,6 +26,7 @@ function App() {
         <Route path="/about" element={<AboutPage />} />
         <Route path="/services" element={<ServicesPage />} />
         <Route path="/why-choose-us" element={<WhyChooseUsPage />} />
+        <Route path="/contact" element={<ContactUSPage />} />
       </Routes>
 
       <Footer />
